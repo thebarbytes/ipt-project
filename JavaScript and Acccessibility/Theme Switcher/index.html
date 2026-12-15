@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Theme Switcher</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="switcher-wrapper">
+      <h1>Atmosphere Theme Switcher</h1>
+      <div class="dropdown-container">
+        <button
+          id="theme-switcher-button"
+          aria-haspopup="true"
+          aria-expanded="false"
+          aria-controls="theme-dropdown"
+        >
+          Switch Theme
+        </button>
+        <ul
+          id="theme-dropdown"
+          role="menu"
+          aria-labelledby="theme-switcher-button"
+          hidden
+        >
+          <li id="theme-daylight" role="menuitem">daylight</li>
+          <li id="theme-midnight" role="menuitem">midnight</li>
+          <li id="theme-forest" role="menuitem">forest</li>
+        </ul>
+      </div>
+      <p id="status" aria-live="polite"></p>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

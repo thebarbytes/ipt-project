@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lightbox Viewer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <main class="viewer-shell">
+      <h1>Scenic Photo Gallery</h1>
+      <div class="gallery">
+        <img
+          class="gallery-item"
+          src="https://cdn.freecodecamp.org/curriculum/labs/stonehenge-thumbnail.jpg"
+          alt="Stonehenge stones at dusk"
+        />
+        <img
+          class="gallery-item"
+          src="https://cdn.freecodecamp.org/curriculum/labs/storm-thumbnail.jpg"
+          alt="Dark storm clouds over a landscape"
+        />
+        <img
+          class="gallery-item"
+          src="https://cdn.freecodecamp.org/curriculum/labs/trees-thumbnail.jpg"
+          alt="Dense green forest trees"
+        />
+      </div>
+    </main>
+
+    <div class="lightbox">
+      <button id="close-btn" aria-label="Close lightbox">&times;</button>
+      <img id="lightbox-image" src="" alt="Full-size preview" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

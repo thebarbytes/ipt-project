@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <main class="weather-app">
+      <header class="app-header">
+        <h1>Atmospheric Conditions</h1>
+        <p class="subtitle">Select a city to fetch live metric weather data.</p>
+      </header>
+
+      <section class="controls" aria-label="City selector">
+        <select id="city-select" aria-label="Choose a city">
+          <option value=""></option>
+          <option value="new york">New York</option>
+          <option value="los angeles">Los Angeles</option>
+          <option value="chicago">Chicago</option>
+          <option value="paris">Paris</option>
+          <option value="tokyo">Tokyo</option>
+          <option value="london">London</option>
+        </select>
+        <button id="get-weather-btn" type="button">Get Weather</button>
+      </section>
+
+      <section id="weather-display" class="weather-panel" aria-live="polite">
+        <div class="location-row">
+          <h2 id="location"></h2>
+          <img id="weather-icon" src="" alt="" />
+        </div>
+
+        <p id="weather-main" class="condition-badge"></p>
+
+        <dl class="metrics-grid">
+          <div class="metric-card">
+            <dt>Temperature</dt>
+            <dd id="main-temperature"></dd>
+          </div>
+          <div class="metric-card">
+            <dt>Feels Like</dt>
+            <dd id="feels-like"></dd>
+          </div>
+          <div class="metric-card">
+            <dt>Humidity</dt>
+            <dd id="humidity"></dd>
+          </div>
+          <div class="metric-card">
+            <dt>Wind Speed</dt>
+            <dd id="wind"></dd>
+          </div>
+          <div class="metric-card">
+            <dt>Wind Gust</dt>
+            <dd id="wind-gust"></dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
