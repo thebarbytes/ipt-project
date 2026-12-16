@@ -6,3 +6,11 @@ function myReplace(str, before, after) {
 
     return str.replace(before, adjustedAfter);
 }
+
+console.log(
+    myReplace(
+        "This is a string!",
+        "This is a previous string!",
+        "This is an after string!",
+    ),
+);

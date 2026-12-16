@@ -5,3 +5,5 @@ function spinalCase(str) {
         .replace(/^-+|-+$/g, "")
         .toLowerCase();
 }
+
+console.log(spinalCase("This is a string!"));

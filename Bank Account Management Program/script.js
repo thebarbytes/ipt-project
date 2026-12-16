@@ -42,8 +42,17 @@ class BankAccount {
 }
 
 const myAccount = new BankAccount();
-myAccount.deposit(200);
-myAccount.deposit(150);
-myAccount.withdraw(50);
-myAccount.deposit(100);
-myAccount.withdraw(25);
+console.log(myAccount.deposit(200));
+console.log(myAccount.deposit(150));
+console.log(myAccount.withdraw(50));
+console.log(myAccount.deposit(100));
+console.log(myAccount.withdraw(25));
+
+function checkPalindrome(text) {
+    const swapped = text.split("").reverse();
+
+    if (text.toLowerCase() === swapped.join("").toLowerCase()) return true;
+    return false;
+}
+
+console.log(checkPalindrome("yaye"));

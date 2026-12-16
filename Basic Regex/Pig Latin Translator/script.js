@@ -1,13 +1,27 @@
 function translatePigLatin(str) {
-    if (/^[aeiou]/i.test(str)) {
-        return `${str}way`;
+    const vowels = ["a", "e", "i", "o", "u"];
+    const lower = str.toLowerCase();
+
+    // Begins with a vowel
+    if (vowels.includes(lower[0])) {
+        return str + "way";
     }
 
-    const consonantClusterMatch = str.match(/^[^aeiou]+/i);
-    if (consonantClusterMatch) {
-        const cluster = consonantClusterMatch[0];
-        return `${str.slice(cluster.length)}${cluster}ay`;
+    // Find index of the first vowel
+    const firstVowelIndex = [...lower].findIndex((char) =>
+        vowels.includes(char),
+    );
+
+    // No vowels found
+    if (firstVowelIndex === -1) {
+        return str + "ay";
     }
 
-    return `${str}ay`;
+    // Begins with a consonant or consonant cluster
+    const prefix = str.slice(0, firstVowelIndex);
+    const rest = str.slice(firstVowelIndex);
+    return rest + prefix + "ay";
 }
+
+console.log(translatePigLatin("Hello World!"));
+console.log(translatePigLatin("This is a string!"));
